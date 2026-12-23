@@ -10,8 +10,8 @@
 
 I’m Prince Raj, an engineering undergrad and a backend-focused full-stack developer working mainly in TypeScript.\
 I like owning the whole flow: designing the API, wiring up jobs and integrations, and shipping the UI.\
-Currently building [GSTRecoPro](https://gstrecopro.in), now with 140+ users.\
-Open to internships, freelance work and open-source collabs. Reach out below!
+Currently building [GSTRecoPro](https://gstrecopro.in), now with 165+ users.\
+Open to internships and freelance work. Reach out below!
 
 ### Languages, Tools and Technologies
 
