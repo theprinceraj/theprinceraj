@@ -67,7 +67,7 @@
     
     <!-- Streak Number -->
     <text x="40" y="40" text-anchor="middle" fill="#ff6b6b" font-size="20" font-weight="bold" font-family="Arial, sans-serif">
-      3
+      4
     </text>
     <text x="40" y="55" text-anchor="middle" fill="#ffffff" font-size="11" font-family="Arial, sans-serif">
       days
@@ -91,17 +91,17 @@
   <g transform="translate(280, 60)">
     <!-- Row 1: Total Contributions & Longest Streak -->
     <text x="0" y="15" fill="#ffffff" font-size="10" opacity="0.7" font-family="Arial, sans-serif">Total Contributions</text>
-    <text x="0" y="30" fill="#00d4aa" font-size="13" font-weight="bold" font-family="Arial, sans-serif">3.4k</text>
+    <text x="0" y="30" fill="#00d4aa" font-size="13" font-weight="bold" font-family="Arial, sans-serif">3.5k</text>
 
     <text x="110" y="15" fill="#ffffff" font-size="10" opacity="0.7" font-family="Arial, sans-serif">Longest Streak</text>
-    <text x="110" y="30" fill="#ff6b6b" font-size="13" font-weight="bold" font-family="Arial, sans-serif">21 days</text>
+    <text x="110" y="30" fill="#ff6b6b" font-size="13" font-weight="bold" font-family="Arial, sans-serif">35 days</text>
 
     <!-- Row 2: Repositories & Followers -->
     <text x="0" y="55" fill="#ffffff" font-size="10" opacity="0.7" font-family="Arial, sans-serif">Repositories</text>
     <text x="0" y="70" fill="#ffffff" font-size="13" font-weight="bold" font-family="Arial, sans-serif">54</text>
 
     <text x="110" y="55" fill="#ffffff" font-size="10" opacity="0.7" font-family="Arial, sans-serif">Followers</text>
-    <text x="110" y="70" fill="#ffffff" font-size="13" font-weight="bold" font-family="Arial, sans-serif">81</text>
+    <text x="110" y="70" fill="#ffffff" font-size="13" font-weight="bold" font-family="Arial, sans-serif">80</text>
 
     <!-- Languages Section -->
     <text x="0" y="95" fill="#ffffff" font-size="10" opacity="0.7" font-family="Arial, sans-serif">Top Languages</text>
